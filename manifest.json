@@ -1,0 +1,26 @@
+{
+    "manifest_version": 3,
+    "name": "AI Tab Manager",
+    "version": "1.0.0",
+    "description": "AI-powered vertical tab manager with smart grouping",
+    "permissions": [
+        "tabs",
+        "tabGroups",
+        "sidePanel",
+        "storage"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "background": {
+        "service_worker": "src/background/index.ts",
+        "type": "module"
+    },
+    "side_panel": {
+        "default_path": "index.html"
+    },
+    "options_ui": {
+        "page": "src/options/index.html",
+        "open_in_tab": true
+    }
+}
